@@ -122,5 +122,3 @@ This project is an AI-powered medical assistant built using Retrieval-Augmented 
 ## Contributing
 Contributions welcome! Fork the repo, create a branch, and submit a PR. Focus on improving tools, UI, or knowledge base.
 
-## License
-MIT License – see [LICENSE](LICENSE) for details.
